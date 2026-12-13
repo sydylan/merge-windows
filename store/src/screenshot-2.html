@@ -1,0 +1,45 @@
+<!doctype html><html><head><link rel="stylesheet" href="base.css"><style>
+body { width: 1280px; height: 800px; background: #f4f6fa; position: relative; }
+h1 { position: absolute; left: 72px; top: 64px; font-size: 46px; font-weight: 700; letter-spacing: -.8px; line-height: 1.12; width: 1100px; }
+.browser { position: absolute; left: 72px; top: 196px; width: 700px; height: 540px; }
+.toolbar { height: 46px; display: flex; align-items: center; gap: 10px; padding: 0 12px; border-bottom: 1px solid #e6e9ee; }
+.omni { flex: 1; height: 30px; border-radius: 15px; background: #f1f3f6; }
+.ext { position: relative; width: 38px; height: 34px; border-radius: 8px; background: #e8f0fe; display: grid; place-items: center; }
+.ext .badge { position: absolute; right: -12px; bottom: -9px; background: #1a73e8; color: #fff; font-size: 11px; font-weight: 700; padding: 1px 5px; border-radius: 7px; border: 2px solid #fff; }
+.tip { position: absolute; right: 8px; top: 90px; background: #3c4043; color: #fff; font-size: 13px; padding: 6px 10px; border-radius: 6px; }
+.body { display: flex; height: calc(100% - 76px); }
+.side { width: 290px; border-right: 1px solid #e6e9ee; }
+.page { flex: 1; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+.page i { display: block; height: 12px; border-radius: 6px; background: #eef1f5; }
+.points { position: absolute; left: 830px; top: 230px; width: 380px; display: flex; flex-direction: column; gap: 34px; }
+.pt { display: flex; gap: 16px; }
+.pt .dot { flex: none; width: 34px; height: 34px; border-radius: 10px; background: #e8f0fe; display: grid; place-items: center; color: #1a73e8; font-weight: 800; font-size: 18px; }
+.pt h3 { font-size: 21px; font-weight: 650; margin-bottom: 6px; }
+.pt p { font-size: 17px; color: #57606a; line-height: 1.4; }
+</style></head><body>
+<h1>Groups, pins and loaded pages come with them.</h1>
+<div class="browser win">
+  <div class="bar"><i></i><i></i><i></i></div>
+  <div class="toolbar"><div class="omni"></div><div class="ext"><img src="../../icons/icon.svg" width="24" height="24"><span class="badge">+12</span></div></div>
+  <div class="tip">Merge all windows into this one</div>
+  <div class="body">
+    <div class="side tabs">
+      <div class="pins"><b style="--c:#4f8ef7"></b><b style="--c:#9a6be0"></b><b style="--c:#34a37a"></b></div>
+      <div class="grp"><span style="background:#34a37a">Research</span><em>4 tabs, collapsed</em></div>
+      <div class="grp"><span style="background:#d65a5a">Shopping</span></div>
+      <div class="ingrp" style="border-color:#d65a5a"><div class="tab"><b class="c5"></b>Running shoes</div><div class="tab"><b class="c7"></b>Shoe size guide</div></div>
+      <div class="grp"><span style="background:#4f8ef7">Trip</span></div>
+      <div class="ingrp" style="border-color:#4f8ef7"><div class="tab active"><b class="c2"></b>Flight options</div><div class="tab"><b class="c6"></b>Hotel near the venue</div></div>
+      <div class="tab"><b class="c3"></b>Green curry recipe</div>
+      <div class="tab"><b class="c8"></b>Packing list</div>
+      <div class="tab"><b class="c1"></b>Q1 planning doc</div>
+    </div>
+    <div class="page"><i style="width:60%;height:22px"></i><i></i><i style="width:92%"></i><i style="width:85%"></i><i style="width:70%"></i><i style="width:88%;margin-top:14px"></i><i style="width:64%"></i></div>
+  </div>
+</div>
+<div class="points">
+  <div class="pt"><div class="dot">1</div><div><h3>Tab groups move whole</h3><p>Name, colour and collapsed state stay as they were.</p></div></div>
+  <div class="pt"><div class="dot">2</div><div><h3>Pinned tabs stay pinned</h3><p>And every window's tabs keep their order.</p></div></div>
+  <div class="pt"><div class="dot">3</div><div><h3>Nothing reloads</h3><p>Tabs are moved, not reopened, so you stay logged in and keep your place.</p></div></div>
+</div>
+</body></html>

@@ -5,20 +5,24 @@
 //   node test/merge.test.mjs
 //
 // Needs Node 18+ and Chrome 126+. Set CHROME_PATH if Chrome isn't in the
-// default macOS location.
+// default macOS location, and EXT_PATH to test an unzipped build instead.
 import { spawn } from 'node:child_process';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const EXT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const EXT = process.env.EXT_PATH || resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const ud = mkdtempSync(join(tmpdir(), 'merge-windows-test-'));
 
 const chrome = spawn(CHROME, [
   '--headless', `--user-data-dir=${ud}`, '--remote-debugging-pipe',
   '--enable-unsafe-extension-debugging', '--no-first-run', '--no-default-browser-check',
+  // Keep start-up quiet and deterministic: no keychain, sync, updates or
+  // background network work racing the test.
+  '--use-mock-keychain', '--password-store=basic', '--disable-sync',
+  '--disable-background-networking', '--disable-component-update', '--disable-default-apps',
   'about:blank',
 ], { stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe'] });
 

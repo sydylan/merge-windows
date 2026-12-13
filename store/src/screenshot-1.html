@@ -1,0 +1,50 @@
+<!doctype html><html><head><link rel="stylesheet" href="base.css"><style>
+body { width: 1280px; height: 800px; background: #f4f6fa; position: relative; }
+.head { position: absolute; left: 72px; top: 64px; }
+.brand { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 600; color: #1a73e8; margin-bottom: 22px; }
+h1 { font-size: 52px; font-weight: 700; letter-spacing: -1px; line-height: 1.1; }
+p.sub { font-size: 24px; color: #57606a; margin-top: 14px; }
+.small { position: absolute; width: 250px; }
+.small .tab { font-size: 12.5px; height: 25px; }
+.label { position: absolute; font-size: 17px; font-weight: 600; color: #57606a; letter-spacing: .2px; }
+.arrow { position: absolute; left: 610px; top: 470px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.btn { position: relative; width: 64px; height: 64px; border-radius: 16px; background: #fff; box-shadow: 0 6px 20px rgba(26,115,232,.25); display: grid; place-items: center; }
+.badge { position: absolute; right: -14px; bottom: -8px; background: #1a73e8; color: #fff; font-size: 13px; font-weight: 700; padding: 3px 7px; border-radius: 9px; border: 2px solid #f4f6fa; }
+.big { position: absolute; left: 770px; top: 268px; width: 440px; }
+</style></head><body>
+<div class="head">
+  <div class="brand"><img src="../../icons/icon.svg" width="34" height="34">Merge Windows</div>
+  <h1>Every Chrome window, merged into one.</h1>
+  <p class="sub">One click moves every tab into the window you're in. Nothing reloads.</p>
+</div>
+
+<div class="small win" style="left:72px;top:300px;transform:rotate(-3deg)"><div class="bar"><i></i><i></i><i></i></div><div class="tabs">
+  <div class="tab active"><b class="c2"></b>Flight options</div><div class="tab"><b class="c6"></b>Hotel near the venue</div><div class="tab"><b class="c8"></b>Packing list</div></div></div>
+<div class="small win" style="left:330px;top:328px;transform:rotate(2deg)"><div class="bar"><i></i><i></i><i></i></div><div class="tabs">
+  <div class="tab active"><b class="c1"></b>Q1 planning doc</div><div class="tab"><b class="c4"></b>Team calendar</div><div class="tab"><b class="c2"></b>Budget sheet</div></div></div>
+<div class="small win" style="left:96px;top:500px;transform:rotate(2deg)"><div class="bar"><i></i><i></i><i></i></div><div class="tabs">
+  <div class="tab active"><b class="c3"></b>Green curry recipe</div><div class="tab"><b class="c5"></b>Grocery list</div></div></div>
+<div class="small win" style="left:346px;top:520px;transform:rotate(-2deg)"><div class="bar"><i></i><i></i><i></i></div><div class="tabs">
+  <div class="tab active"><b class="c5"></b>Running shoes</div><div class="tab"><b class="c7"></b>Shoe size guide</div><div class="tab"><b class="c1"></b>Returns policy</div></div></div>
+<div class="label" style="left:72px;top:712px">Before: 4 windows</div>
+
+<div class="arrow">
+  <div class="btn"><img src="../../icons/icon.svg" width="40" height="40"><span class="badge">+8</span></div>
+  <svg width="96" height="28" viewBox="0 0 96 28"><path d="M4 14 H82 M70 4 L86 14 L70 24" fill="none" stroke="#1a73e8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</div>
+
+<div class="big win"><div class="bar"><i></i><i></i><i></i></div><div class="tabs">
+  <div class="tab active"><b class="c1"></b>Q1 planning doc</div>
+  <div class="tab"><b class="c4"></b>Team calendar</div>
+  <div class="tab"><b class="c2"></b>Budget sheet</div>
+  <div class="tab"><b class="c2"></b>Flight options</div>
+  <div class="tab"><b class="c6"></b>Hotel near the venue</div>
+  <div class="tab"><b class="c8"></b>Packing list</div>
+  <div class="tab"><b class="c3"></b>Green curry recipe</div>
+  <div class="tab"><b class="c5"></b>Grocery list</div>
+  <div class="tab"><b class="c5"></b>Running shoes</div>
+  <div class="tab"><b class="c7"></b>Shoe size guide</div>
+  <div class="tab"><b class="c1"></b>Returns policy</div>
+</div></div>
+<div class="label" style="left:770px;top:712px">After: 1 window, same tabs, still loaded</div>
+</body></html>

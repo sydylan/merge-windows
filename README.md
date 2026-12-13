@@ -51,6 +51,10 @@ node test/merge.test.mjs
 
 This starts a throwaway headless Chrome with a temporary profile (your own browser isn't touched), loads the extension, builds four windows with pinned tabs and tab groups, merges them and checks the result. It needs Node 18+ and Chrome 126+; set `CHROME_PATH` if Chrome isn't at the default macOS location.
 
+## Releasing
+
+`scripts/package.sh` builds the Chrome Web Store upload zip in `dist/`, with only the files the extension needs. Store listing text, privacy answers and images are in [`store/`](store/LISTING.md); `store/render.sh` re-renders the images from `store/src/`.
+
 ## Licence
 
 MIT
